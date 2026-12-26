@@ -1,4 +1,7 @@
 # MediRendez-vous — Prise de rendez-vous médical
+Projet Prise de rendez-vous médical
+Rahma Chmarkh
+Zineb Ait Oubela
 
 Application pédagogique réalisée en **PHP procédural**, **MySQL**, **HTML** et **CSS**, sans framework.
 

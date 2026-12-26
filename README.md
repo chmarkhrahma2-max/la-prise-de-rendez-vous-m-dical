@@ -34,3 +34,5 @@ Compte administrateur supplémentaire :
 
 ## Notes
 Les horaires proposés sont des créneaux de démonstration fixes (09h–12h et 14h–17h). Pour un vrai service médical, il faudrait ajouter un calendrier de disponibilités configurable, des notifications, une politique de confidentialité et une validation métier plus complète.
+
+
